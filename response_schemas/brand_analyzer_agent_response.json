@@ -1,0 +1,22 @@
+{
+  "agent_name": "Brand Analyzer Agent",
+  "agent_id": "699bc5e853a334d5ec0bf032",
+  "description": "Brand identity analyst that extracts brand voice, visual aesthetic, tone, and audience from websites and social media to produce a detailed brand profile.",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "brand_voice": "string",
+    "visual_aesthetic": "string",
+    "tone_descriptors": ["string"],
+    "messaging_pillars": [{"pillar": "string", "description": "string"}],
+    "target_audience": {
+      "demographics": "string",
+      "psychographics": "string",
+      "pain_points": ["string"]
+    },
+    "color_palette": "string",
+    "content_themes": ["string"],
+    "confidence_level": "string",
+    "summary": "string"
+  }
+}

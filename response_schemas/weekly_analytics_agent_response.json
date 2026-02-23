@@ -1,0 +1,102 @@
+{
+  "agent_name": "Weekly Analytics Agent",
+  "agent_id": "699bc65074f59c4579ca7c09",
+  "description": "Performance analytics specialist that compiles weekly social media metrics, competitor benchmarks, and ROI analysis with actionable recommendations, delivered via Gmail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_period": "string",
+    "metrics": {
+      "engagement_rate": {
+        "current": "string",
+        "previous": "string",
+        "trend": "string"
+      },
+      "follower_growth": {
+        "net_new": "string",
+        "growth_rate": "string",
+        "trend": "string"
+      },
+      "conversions": {
+        "link_clicks": "string",
+        "website_visits": "string",
+        "trend": "string"
+      },
+      "roi": {
+        "estimated_value": "string",
+        "cost_per_engagement": "string",
+        "trend": "string"
+      }
+    },
+    "competitor_benchmarks": [
+      {
+        "competitor_name": "string",
+        "engagement_rate": "string",
+        "notable_activity": "string"
+      }
+    ],
+    "top_performing_content": [
+      {
+        "content_description": "string",
+        "metric_highlight": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "recommendation": "string",
+        "expected_impact": "string",
+        "priority": "string"
+      }
+    ],
+    "delivery_status": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "report_period": "sample string",
+    "metrics": {
+      "engagement_rate": {
+        "current": "sample string",
+        "previous": "sample string",
+        "trend": "sample string"
+      },
+      "follower_growth": {
+        "net_new": "sample string",
+        "growth_rate": "sample string",
+        "trend": "sample string"
+      },
+      "conversions": {
+        "link_clicks": "sample string",
+        "website_visits": "sample string",
+        "trend": "sample string"
+      },
+      "roi": {
+        "estimated_value": "sample string",
+        "cost_per_engagement": "sample string",
+        "trend": "sample string"
+      }
+    },
+    "competitor_benchmarks": [
+      {
+        "competitor_name": "sample string",
+        "engagement_rate": "sample string",
+        "notable_activity": "sample string"
+      }
+    ],
+    "top_performing_content": [
+      {
+        "content_description": "sample string",
+        "metric_highlight": "sample string"
+      }
+    ],
+    "recommendations": [
+      {
+        "recommendation": "sample string",
+        "expected_impact": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "delivery_status": "sample string",
+    "summary": "sample string"
+  }
+}

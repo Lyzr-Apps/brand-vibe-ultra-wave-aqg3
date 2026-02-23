@@ -1,0 +1,60 @@
+{
+  "agent_name": "Content Generation Agent",
+  "agent_id": "699bc62e57af57affd32ad00",
+  "description": "Creative content strategist and copywriter that transforms competitive intelligence into high-performing social media content campaigns with full copy, scripts, creative direction, and posting schedules.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_name": "string",
+    "content_pieces": [
+      {
+        "id": "string",
+        "content_type": "string",
+        "format": "string",
+        "copy": "string",
+        "script": "string",
+        "creative_direction": "string",
+        "hashtags": [
+          "string"
+        ],
+        "suggested_date": "string",
+        "suggested_time": "string",
+        "external_tool_prompts": "string",
+        "rationale": "string"
+      }
+    ],
+    "posting_schedule_summary": "string",
+    "campaign_strategy": "string"
+  },
+  "example_response": {
+    "campaign_name": "sample string",
+    "content_pieces": [
+      {
+        "id": "sample string",
+        "content_type": "sample string",
+        "format": "sample string",
+        "copy": "sample string",
+        "script": "sample string",
+        "creative_direction": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "suggested_date": "sample string",
+        "suggested_time": "sample string",
+        "external_tool_prompts": "sample string",
+        "rationale": "sample string"
+      }
+    ],
+    "posting_schedule_summary": "sample string",
+    "campaign_strategy": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

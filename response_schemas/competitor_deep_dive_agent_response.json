@@ -1,0 +1,23 @@
+{
+  "agent_name": "Competitor Deep-Dive Agent",
+  "agent_id": "699bc5e874f59c4579ca7c03",
+  "description": "Competitive intelligence analyst that researches competitor social media presence, identifies top-performing content, and extracts engagement patterns and messaging strategies.",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "competitors": [{
+      "name": "string",
+      "url": "string",
+      "content_formats": ["string"],
+      "posting_frequency": "string",
+      "top_posts": [{"description": "string", "engagement_reason": "string", "format": "string"}],
+      "messaging_strategy": "string",
+      "visual_style": "string",
+      "hashtag_strategy": "string",
+      "estimated_engagement_rate": "string"
+    }],
+    "cross_competitor_patterns": ["string"],
+    "opportunities": ["string"],
+    "summary": "string"
+  }
+}

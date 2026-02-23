@@ -1,0 +1,21 @@
+{
+  "agent_name": "Industry Trend Agent",
+  "agent_id": "699bc5e8ac313b176acdea5a",
+  "description": "Social media trend analyst that identifies viral content patterns and industry-specific high-performing content across platforms.",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "industry": "string",
+    "high_performing_content": [{
+      "description": "string",
+      "platform": "string",
+      "format": "string",
+      "success_factors": ["string"],
+      "engagement_level": "string"
+    }],
+    "viral_patterns": [{"pattern": "string", "description": "string", "example": "string"}],
+    "emerging_trends": [{"trend": "string", "opportunity": "string", "adoption_stage": "string"}],
+    "success_themes": ["string"],
+    "summary": "string"
+  }
+}

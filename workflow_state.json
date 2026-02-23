@@ -1,0 +1,65 @@
+{
+  "agents": {
+    "brand_analyzer": {
+      "agent_id": "699bc5e853a334d5ec0bf032",
+      "name": "Brand Analyzer Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "competitor_deep_dive": {
+      "agent_id": "699bc5e874f59c4579ca7c03",
+      "name": "Competitor Deep-Dive Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "industry_trend": {
+      "agent_id": "699bc5e8ac313b176acdea5a",
+      "name": "Industry Trend Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "manager": {
+      "agent_id": "699bc601d0caccbfc05176eb",
+      "name": "Brand & Competitor Intelligence Manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699bc5e853a334d5ec0bf032",
+        "699bc5e874f59c4579ca7c03",
+        "699bc5e8ac313b176acdea5a"
+      ]
+    },
+    "content_generation": {
+      "agent_id": "699bc62e57af57affd32ad00",
+      "name": "Content Generation Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "campaign_delivery": {
+      "agent_id": "699bc650cdfd71b8f1835e79",
+      "name": "Campaign Delivery Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    },
+    "weekly_analytics": {
+      "agent_id": "699bc65074f59c4579ca7c09",
+      "name": "Weekly Analytics Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "schedule_id": "699bc657399dfadeac386f85",
+      "cron": "0 9 * * 1",
+      "timezone": "America/New_York"
+    }
+  },
+  "schedules": {
+    "weekly_analytics_schedule": {
+      "schedule_id": "699bc657399dfadeac386f85",
+      "agent_id": "699bc65074f59c4579ca7c09",
+      "cron_expression": "0 9 * * 1",
+      "timezone": "America/New_York",
+      "description": "Weekly analytics report every Monday at 9:00 AM ET"
+    }
+  }
+}

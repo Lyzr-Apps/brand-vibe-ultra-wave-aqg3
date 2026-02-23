@@ -1,0 +1,146 @@
+{
+  "agent_name": "Brand & Competitor Intelligence Manager",
+  "agent_id": "699bc601d0caccbfc05176eb",
+  "description": "Strategic intelligence coordinator that orchestrates brand analysis, competitor research, and industry trend identification to produce unified actionable insights for social media marketing.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "brand_profile": {
+      "brand_voice": "string",
+      "visual_aesthetic": "string",
+      "tone_descriptors": [
+        "string"
+      ],
+      "messaging_pillars": [
+        {
+          "pillar": "string",
+          "description": "string"
+        }
+      ],
+      "target_audience": {
+        "demographics": "string",
+        "psychographics": "string",
+        "pain_points": [
+          "string"
+        ]
+      },
+      "summary": "string"
+    },
+    "competitor_analysis": [
+      {
+        "name": "string",
+        "top_posts": [
+          {
+            "description": "string",
+            "engagement_reason": "string",
+            "format": "string"
+          }
+        ],
+        "messaging_strategy": "string",
+        "estimated_engagement_rate": "string"
+      }
+    ],
+    "industry_trends": {
+      "high_performers": [
+        {
+          "description": "string",
+          "format": "string",
+          "success_factors": [
+            "string"
+          ]
+        }
+      ],
+      "viral_patterns": [
+        "string"
+      ],
+      "emerging_trends": [
+        "string"
+      ]
+    },
+    "success_themes": [
+      "string"
+    ],
+    "strategic_recommendations": [
+      {
+        "recommendation": "string",
+        "rationale": "string",
+        "priority": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "brand_profile": {
+      "brand_voice": "sample string",
+      "visual_aesthetic": "sample string",
+      "tone_descriptors": [
+        "sample string"
+      ],
+      "messaging_pillars": [
+        {
+          "pillar": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "target_audience": {
+        "demographics": "sample string",
+        "psychographics": "sample string",
+        "pain_points": [
+          "sample string"
+        ]
+      },
+      "summary": "sample string"
+    },
+    "competitor_analysis": [
+      {
+        "name": "sample string",
+        "top_posts": [
+          {
+            "description": "sample string",
+            "engagement_reason": "sample string",
+            "format": "sample string"
+          }
+        ],
+        "messaging_strategy": "sample string",
+        "estimated_engagement_rate": "sample string"
+      }
+    ],
+    "industry_trends": {
+      "high_performers": [
+        {
+          "description": "sample string",
+          "format": "sample string",
+          "success_factors": [
+            "sample string"
+          ]
+        }
+      ],
+      "viral_patterns": [
+        "sample string"
+      ],
+      "emerging_trends": [
+        "sample string"
+      ]
+    },
+    "success_themes": [
+      "sample string"
+    ],
+    "strategic_recommendations": [
+      {
+        "recommendation": "sample string",
+        "rationale": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
